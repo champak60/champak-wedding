@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="as" class="lock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>শুভ বিবাহ · Priyanka &amp; Anurag</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===== 1. TOKENS ===== */
+:root{--wine:#2a050a;--maroon:#4a0a12;--cream:#f6ecd9;--ivory:#fffaf0;--ink:#3a1a0e;--soft:#8a6a52;--red:#b3121d;--gold:#e2b65a;--gold2:#f3dca0;
+--ease:cubic-bezier(.22,.8,.24,1);--pop:cubic-bezier(.34,1.56,.64,1);
+--gb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 24'%3E%3Cpath d='M20 1L33 12 20 23 7 12z' fill='%23b3121d'/%3E%3Cpath d='M20 5L28 12 20 19 12 12z' fill='%23fffaf0'/%3E%3Ccircle cx='20' cy='12' r='2.4' fill='%23b3121d'/%3E%3Ccircle cx='1.5' cy='12' r='1.5' fill='%23b3121d'/%3E%3Ccircle cx='38.5' cy='12' r='1.5' fill='%23b3121d'/%3E%3C/svg%3E")}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html.lock,body.lock{overflow:hidden;height:100svh}
+body{margin:0;background:var(--wine);color:var(--cream);font-family:'Noto Serif Bengali',serif;overflow-x:hidden;-webkit-text-size-adjust:100%}
+.as{font-family:'Noto Serif Bengali',serif;font-weight:700;font-size:1rem;line-height:1.5;display:block}
+.en{font:italic 500 1.05rem/1.3 'Cormorant Garamond',serif;color:var(--soft);display:block}
+.hero .en,#cover .en,.night .en{color:var(--gold2)}
+.lab{font:500 .72rem Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* gamosa border */
+.gb{height:34px;background:var(--gb) repeat-x center/34px 20px,var(--ivory);box-shadow:inset 0 3px 0 var(--red),inset 0 5px 0 var(--ivory),inset 0 7px 0 var(--red),inset 0 -3px 0 var(--red),inset 0 -5px 0 var(--ivory),inset 0 -7px 0 var(--red)}
+/* ===== 2. CANVAS ===== */
+#jc{position:fixed;left:0;top:0;z-index:50;pointer-events:none}
+/* ===== 3. COVER ===== */
+#cover{position:fixed;inset:0;z-index:40;border:0;padding:0;margin:0;background:none;cursor:pointer;font:inherit;color:var(--ink);overflow:hidden;display:block;width:100%}
+#cover .h{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,transparent 0 6px,#b3121d0f 6px 7px),repeating-linear-gradient(0deg,transparent 0 6px,#e2b65a1f 6px 7px),linear-gradient(#fffaf0,#f1e2c0);transition:transform 1.6s var(--ease)}
+#cover .l{left:0}#cover .r{right:0}
+#cover .h .gb{position:absolute;left:0;right:0}
+#cover .t{top:0}#cover .b{bottom:0}
+#cover .l::after,#cover .r::before{content:"";position:absolute;top:34px;bottom:34px;width:12px;background:repeating-linear-gradient(90deg,var(--red) 0 2px,var(--ivory) 2px 5px)}
+#cover .l::after{right:0}#cover .r::before{left:0}
+#cover .m{position:absolute;inset:0;text-align:center;transition:opacity .7s}
+#cover .m>*{position:absolute;left:0;right:0;margin:0 auto}
+#cover .k{top:9%}
+#cover .k .as{font-size:1.6rem;font-weight:900;color:var(--red)}
+#cover .bun{top:47%;width:min(70vw,300px);height:auto}
+#cover .rib{top:61%;width:max-content;background:var(--red);color:var(--cream);padding:6px 30px;clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%);filter:drop-shadow(0 2px 0 #7a0c14)}
+#cover .rib .as{font-size:1.15rem}
+#cover .hint{top:76%;animation:pulse 2.2s ease-in-out infinite}
+#cover .hint .as{color:var(--red)}
+#cover.open .l{transform:translateX(-103%)}#cover.open .r{transform:translateX(103%)}#cover.open .m{opacity:0}
+@keyframes pulse{50%{opacity:.5;transform:scale(.97)}}
+/* ===== 4. NAV ===== */
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:10px 14px;padding-top:max(10px,env(safe-area-inset-top));color:var(--cream);transition:color .4s,opacity .6s;pointer-events:none}
+.nav>*{pointer-events:auto}
+body.lock .nav{opacity:0;pointer-events:none}
+.nav.p{color:var(--ink)}
+.brand{display:flex;gap:8px;align-items:center;font:600 1.35rem 'Cormorant Garamond',serif;text-decoration:none;color:inherit}
+.logo{width:38px;height:30px;display:block}
+.logo svg{width:100%;height:100%;opacity:0;transition:opacity .3s}
+.docked .logo svg{opacity:1}
+.amp{color:var(--gold);font-style:italic}
+.pill{position:absolute;left:50%;top:10px;transform:translateX(-50%);display:flex;padding:4px;border-radius:99px;background:rgba(74,10,18,.4);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid #e2b65a66;transition:transform .5s var(--ease),opacity .4s}
+.nav.p .pill{background:rgba(255,250,240,.7)}
+.pill a{position:relative;z-index:1;padding:8px 14px;font:500 .7rem Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:inherit;text-decoration:none;transition:color .3s}
+.pill a.on{color:var(--wine)}
+.hl{position:absolute;top:4px;bottom:4px;left:0;border-radius:99px;background:var(--gold);width:0;opacity:0;transition:transform .5s var(--ease),width .5s var(--ease),opacity .3s}
+.save{font:600 .68rem Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--wine);background:linear-gradient(var(--gold2),var(--gold));padding:10px 14px;border-radius:99px;box-shadow:0 2px 10px #0004}
+@media(max-width:760px){
+.pill{position:fixed;top:auto;bottom:max(12px,env(safe-area-inset-bottom))}
+.pill a{padding:9px 11px;font-size:.62rem;letter-spacing:.1em}
+.pinned .pill{transform:translate(-50%,220%);opacity:0}}
+/* ===== 5. HERO ===== */
+.hero{position:relative;min-height:100svh;background:radial-gradient(circle at 50% 38%,#6a1220,var(--maroon) 58%,var(--wine));text-align:center;overflow:hidden;padding:84px 20px 76px;display:flex;flex-direction:column;align-items:center;justify-content:center;outline:0}
+.wm{position:absolute;left:50%;top:36%;transform:translate(-50%,-50%);font:900 min(64vw,420px)/1 'Noto Serif Bengali',serif;color:#e2b65a14;white-space:nowrap;pointer-events:none;user-select:none}
+.slot{position:relative;z-index:2;width:min(70vw,350px);aspect-ratio:1;margin:14px 0 18px;touch-action:pan-y;cursor:grab}
+.slot i{position:absolute;left:50%;top:50%;border:1px solid #e2b65a44;border-radius:50%;transform:translate(-50%,-50%);animation:br 7s ease-in-out infinite}
+@keyframes br{50%{transform:translate(-50%,-50%) scale(1.04)}}
+.hero .z{position:relative;z-index:2}
+.names{font:600 clamp(2.5rem,11vw,5rem)/1 'Cormorant Garamond',serif;margin:6px 0 4px;color:var(--cream)}
+.hero .as{color:var(--cream)}
+.hero .big{font-size:1.3rem}
+.fd{opacity:0;transform:translateY(16px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*.16s)}
+.landed .fd{opacity:1;transform:none}
+.cue{margin-top:20px;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--gold2)}
+.cue b{display:block;width:1px;height:34px;background:linear-gradient(var(--gold),transparent);transform-origin:top;animation:fall 2s ease-in-out infinite}
+@keyframes fall{0%{transform:scaleY(0)}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.tea{position:absolute;top:30%;width:96px;height:230px;opacity:.55;animation:sw 8s ease-in-out infinite;transform-origin:bottom}
+.tea.a{left:-14px}.tea.b{right:-14px;transform:scaleX(-1);animation-name:sw2}
+@keyframes sw{50%{transform:rotate(3deg)}}@keyframes sw2{50%{transform:scaleX(-1) rotate(3deg)}}
+.sp{position:absolute;z-index:1;left:var(--x);top:var(--y);width:var(--s);height:var(--s);background:var(--c);border-radius:50% 50% 50% 10%;opacity:.75;animation:fl 9s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes fl{50%{transform:translate(10px,-22px) rotate(40deg)}}
+.off *{animation-play-state:paused!important}
+/* ===== 6. PLACEHOLDERS ===== */
+.ph{position:relative;padding:60px 20px;text-align:center;min-height:42vh;display:grid;place-content:center;gap:6px}
+.ph .gb{position:absolute;top:0;left:0;right:0}
+.paper{background:var(--ivory);color:var(--ink)}
+.night{background:var(--maroon);color:var(--cream)}
+.paper .as{color:var(--red)}
+.ph small{font:500 .7rem Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.6;margin-top:10px}
+footer{background:var(--wine);color:var(--cream);text-align:center;padding:36px 20px calc(90px + env(safe-area-inset-bottom))}
+footer .en{color:var(--gold2)}
+@media(prefers-reduced-motion:reduce){
+*{animation:none!important;scroll-behavior:auto!important}
+.fd{opacity:1;transform:none;transition:none}
+#cover .h,#cover .m{transition-duration:.01s}}
+</style>
+</head>
+<body class="lock">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="tea" viewBox="0 0 90 230"><path d="M12 228Q50 130 30 6" fill="none" stroke="#c9a24a" stroke-width="2"/>
+<path d="M32 40q34-8 50 14-30 12-50-14z" fill="#35633a"/><path d="M26 82q-30-6-24 20 26 2 24-20z" fill="#2f5a33"/><path d="M34 110q36-6 50 16-32 10-50-16z" fill="#35633a"/><path d="M22 150q-30-4-20 22 24 0 20-22z" fill="#2f5a33"/><path d="M26 184q30-6 44 14-28 10-44-14z" fill="#35633a"/></symbol>
+<symbol id="jm" viewBox="0 0 40 30"><ellipse cx="20" cy="21" rx="19" ry="7" fill="#c49c5c"/><path d="M7 19Q20-5 33 19Q20 25 7 19z" fill="#b3121d"/><path d="M14 11Q20-2 26 11Q20 14 14 11z" fill="#e0b34e"/><circle cx="20" cy="3" r="1.8" fill="#e0b34e"/></symbol>
+</defs></svg>
+
+<canvas id="jc" aria-hidden="true"></canvas>
+
+<!-- ===== COVER ===== -->
+<button id="cover" aria-label="Open the invitation · নিমন্ত্ৰণ খোলক">
+<span class="h l"><span class="gb t"></span><span class="gb b"></span></span>
+<span class="h r"><span class="gb t"></span><span class="gb b"></span></span>
+<span class="m">
+<span class="k"><span class="as">নিমন্ত্ৰণ পত্ৰ</span><span class="en">An invitation</span></span>
+<svg class="bun" viewBox="0 0 220 120" aria-hidden="true"><rect x="8" y="68" width="204" height="44" rx="9" fill="#fffaf0" stroke="#b3121d" stroke-width="2.5"/><rect x="8" y="76" width="204" height="4" fill="#b3121d"/><rect x="8" y="100" width="204" height="4" fill="#b3121d"/><rect x="22" y="40" width="176" height="40" rx="9" fill="#f6ecd9" stroke="#b3121d" stroke-width="2.5"/><rect x="22" y="48" width="176" height="4" fill="#b3121d"/><rect x="22" y="68" width="176" height="4" fill="#b3121d"/><rect x="40" y="14" width="140" height="38" rx="9" fill="#fffaf0" stroke="#b3121d" stroke-width="2.5"/><rect x="40" y="22" width="140" height="4" fill="#b3121d"/><rect x="40" y="40" width="140" height="4" fill="#b3121d"/></svg>
+<span class="rib"><span class="as">শুভ বিবাহ</span></span>
+<span class="hint"><span class="as">খুলিবলৈ জাপিখনত টিপক</span><span class="en">Tap the japi to open</span></span>
+</span>
+</button>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+<a class="brand" href="#top" aria-label="Priyanka and Anurag · প্ৰয়ংকা আৰু অনুৰাগ"><span class="logo" id="logo"><svg viewBox="0 0 40 30" aria-hidden="true"><use href="#jm"/></svg></span><span>P <span class="amp">&amp;</span> A</span></a>
+<nav class="pill" aria-label="Sections">
+<span class="hl"></span>
+<a href="#invite" data-k="invite" aria-label="Invite · নিমন্ত্ৰণ">Invite</a><a href="#rituals" data-k="rituals" aria-label="Rituals · অনুষ্ঠান">Rituals</a><a href="#rsvp" data-k="rsvp" aria-label="RSVP · উপস্থিতি">RSVP</a><a href="#travel" data-k="details" aria-label="Details · বিৱৰণ">Details</a>
+</nav>
+<a class="save" href="#date" aria-label="Save the date · তাৰিখ ৰাখক">Save the date</a>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero dark" id="top" tabindex="-1" data-th="night">
+<div class="wm" aria-hidden="true">বিয়া</div>
+<svg class="tea a" aria-hidden="true"><use href="#tea"/></svg><svg class="tea b" aria-hidden="true"><use href="#tea"/></svg>
+<span class="sp" style="--x:14%;--y:22%;--s:16px;--c:#f29a1f;--d:0s"></span><span class="sp" style="--x:82%;--y:18%;--s:12px;--c:#c13f8e;--d:-2s"></span><span class="sp" style="--x:8%;--y:62%;--s:12px;--c:#3f6b3a;--d:-4s"></span><span class="sp" style="--x:88%;--y:58%;--s:16px;--c:#ffc34a;--d:-1s"></span><span class="sp" style="--x:22%;--y:84%;--s:12px;--c:#6b4a2a;--d:-5s"></span><span class="sp" style="--x:76%;--y:82%;--s:14px;--c:#e070b4;--d:-3s"></span>
+<div class="z fd" style="--i:0"><span class="as">শুভ বিবাহ</span><span class="en">The wedding of</span></div>
+<div class="slot" id="slot" role="img" aria-label="A 3D japi. Drag to spin it · জাপিখন ঘূৰাওক"><i style="width:130%;height:130%"></i><i style="width:170%;height:170%;animation-delay:-2s"></i><i style="width:215%;height:215%;animation-delay:-4s"></i></div>
+<h1 class="names z fd" style="--i:1">Priyanka <span class="amp">&amp;</span> Anurag</h1>
+<div class="z fd" style="--i:2"><span class="as big">প্ৰয়ংকা আৰু অনুৰাগ</span></div>
+<div class="z fd" style="--i:3;margin-top:14px"><span class="as">শুক্ৰবাৰ · ১২ ফেব্ৰুৱাৰী ২০২৭ · ডিব্ৰুগড়</span><span class="en">Friday · 12 February 2027 · Dibrugarh</span></div>
+<div class="z fd" style="--i:4;margin-top:12px"><span class="as">জাপিখন ঘূৰাওক</span><span class="en">Drag to spin the japi</span></div>
+<div class="cue z fd" style="--i:5"><span class="lab">Scroll</span><b></b></div>
+</section>
+<div id="rest"></div>
+</main>
+<footer>
+<span class="as">নমুনা নিমন্ত্ৰণ: নাম, পৰিয়াল, তাৰিখ, ঠাই আৰু ফোন নম্বৰ নমুনা বিষয়বস্তু।</span>
+<span class="en">Demo invitation: names, families, dates, venue and phone are sample content.</span>
+</footer>
+
+<script>
+/* ===== CONFIG (swap real details here in later stages) ===== */
+const CFG={wedding:'2027-02-12T18:00:00+05:30',wa:'919800000000'};
+(()=>{
+const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),ease=t=>t*t*(3-2*t);
+/* ===== PLACEHOLDER SECTIONS (filled in later stages) ===== */
+[['invite','paper','invite','সাদৰ নিমন্ত্ৰণ','Invitation',2],['families','night','invite','দুয়ো পৰিয়াল','The families',3],['date','paper','invite','শুভ বিবাহৰ দিন','The wedding day',2],['countdown','night','invite','সময়ৰ গণনা','Countdown',2],['rituals','night','rituals','অনুষ্ঠান','Rituals',4],['rsvp','night','rsvp','উপস্থিতি নিশ্চিত কৰক','RSVP and venue',6],['dress','paper','details','সাজপাৰ','Dress code',6],['story','night','details','আমাৰ কাহিনী','Our story',7],['travel','paper','details','কেনেকৈ আহিব','Getting to Dibrugarh',8],['blessing','night','details','আশীৰ্বাদ','Blessing',8]].forEach(([id,th,nv,as,en,n])=>{
+ const s=document.createElement('section');s.id=id;s.className='ph '+th;s.dataset.th=th;s.dataset.nav=nv;
+ s.innerHTML=(id=='invite'?'<div class="gb"></div>':'')+`<span class="as">${as}</span><span class="en">${en}</span><small>Coming in stage ${n}</small>`;
+ $('#rest').appendChild(s)});
+/* ===== 3D JAPI ENGINE (painter's algorithm, 2D canvas) ===== */
+const cv=$('#jc'),cx=cv.getContext('2d'),cover=$('#cover'),slot=$('#slot'),logo=$('#logo');
+const hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+const C={g1:hx('#e0b34e'),g2:hx('#c18f2e'),br:hx('#4a2c10'),red:hx('#b3121d'),b1:hx('#e8cb8f'),b2:hx('#c49c5c'),c1:hx('#eac366'),c2:hx('#c9943a'),cr:hx('#f6ecd9'),u1:hx('#3a2412'),u2:hx('#2a190b'),mar:hx('#4a0a12'),gd:hx('#e2b65a')};
+const N=64,TAU=Math.PI*2,RR=[.40,.47,.52,.585,.66,.74,.80,.86,.93,1.0];
+const sag=r=>-.08*Math.pow((r-.40)/.60,1.35);
+const P=(r,a,y)=>[r*Math.cos(a),y,r*Math.sin(a)];
+const Q=[];
+function nrm(p,flip){const u=[p[1][0]-p[0][0],p[1][1]-p[0][1],p[1][2]-p[0][2]],v=[p[3][0]-p[0][0],p[3][1]-p[0][1],p[3][2]-p[0][2]];
+ let n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];const l=Math.hypot(...n);
+ if(l<1e-9)return[0,1,0];n=n.map(x=>x/l);return n[1]<0?n.map(x=>-x):n}
+// brim: 9 bands x 64
+for(let j=0;j<9;j++)for(let i=0;i<N;i++){
+ const a0=i/N*TAU,a1=(i+1)/N*TAU,r0=RR[j],r1=RR[j+1],y0=sag(r0),y1=sag(r1),alt=i%2;
+ const c=j==0||j==6?(alt?C.g1:C.g2):j==1||j==5?C.br:j<5?C.red:((i+j)%2?C.b1:C.b2);
+ const p=[P(r0,a0,y0),P(r0,a1,y0),P(r1,a1,y1),P(r1,a0,y1)];
+ Q.push({p,c,u:j==8?C.mar:((i+j)%2?C.u1:C.u2),n:nrm(p)})}
+// crown: 7 rings up to the point
+const cy=k=>.356*(1-Math.pow(1-k/7,2)),cr=k=>.4*(1-k/7);
+for(let k=0;k<7;k++)for(let i=0;i<N;i++){
+ const a0=i/N*TAU,a1=(i+1)/N*TAU,p=[P(cr(k),a0,cy(k)),P(cr(k),a1,cy(k)),P(cr(k+1),a1,cy(k+1)),P(cr(k+1),a0,cy(k+1))];
+ Q.push({p,c:k==0||k==6?C.red:(i%2?C.c1:C.c2),u:C.u1,n:nrm(p)})}
+// thin rim band below the edge (two-sided)
+for(let i=0;i<N;i++){const a0=i/N*TAU,a1=(i+1)/N*TAU,m=(a0+a1)/2,p=[P(1,a0,sag(1)),P(1,a1,sag(1)),P(1,a1,sag(1)-.05),P(1,a0,sag(1)-.05)];
+ Q.push({p,c:C.g2,u:C.g2,n:[Math.cos(m),0,Math.sin(m)],two:1})}
+// decals: lozenges (cream / red / gold) on the red band, small cream between, studs on the crown
+function loz(r,a,dr,dt,c,y){return{p:[P(r+dr,a,y),P(r,a+dt/r,y),P(r-dr,a,y),P(r,a-dt/r,y)],c,n:[0,1,0],d:1}}
+const yb=sag(.63)+.004;
+for(let k=0;k<12;k++){const a=k/12*TAU;
+ Q.push(loz(.63,a,.085,.1,C.cr,yb),loz(.63,a,.055,.065,C.red,yb+.001),loz(.63,a,.02,.025,C.gd,yb+.002),loz(.63,a+TAU/24,.035,.04,C.cr,yb));}
+for(let k=0;k<8;k++)Q.push(loz(.372,k/8*TAU,.014,.02,C.cr,.052));
+const EDGE=[...Array(N+1)].map((_,i)=>P(1,i/N*TAU,sag(1)));
+const LD=[-.5,.62,.6];
+function draw(x0,y0,d,yaw,tilt){
+ const S=d/2*.98,sT=Math.sin(tilt),cT=Math.cos(tilt),sY=Math.sin(yaw),cY=Math.cos(yaw);
+ if(S>30){cx.fillStyle='rgba(20,4,2,.22)';cx.beginPath();cx.ellipse(x0,y0+S*(.95*sT+.2),S*.9,S*.17,0,0,TAU);cx.fill()}
+ const tr=p=>{const z1=-p[0]*sY+p[2]*cY;return[x0+(p[0]*cY+p[2]*sY)*S,y0-(p[1]*cT-z1*sT)*S,p[1]*sT+z1*cT]};
+ const out=[];
+ for(const q of Q){
+  const n=q.n,nz1=-n[0]*sY+n[2]*cY,nx=n[0]*cY+n[2]*sY,ny=n[1]*cT-nz1*sT,nz=n[1]*sT+nz1*cT;
+  const top=nz>0;if(q.d&&!top)continue;
+  const dot=Math.max(0,(top||q.two?1:-1)*(nx*LD[0]+ny*LD[1]+nz*LD[2]));
+  const m=top||q.two?Math.min(1.12,.58+.55*dot):.55+.25*dot,c=top||q.two?q.c:q.u;
+  const pts=q.p.map(tr);
+  out.push({z:(pts[0][2]+pts[1][2]+pts[2][2]+pts[3][2])/4+(q.d?.04:0),pts,col:`rgb(${c[0]*m|0},${c[1]*m|0},${c[2]*m|0})`})}
+ out.sort((a,b)=>a.z-b.z);
+ cx.lineWidth=.7;cx.lineJoin='round';
+ for(const o of out){cx.fillStyle=cx.strokeStyle=o.col;cx.beginPath();cx.moveTo(o.pts[0][0],o.pts[0][1]);for(let i=1;i<4;i++)cx.lineTo(o.pts[i][0],o.pts[i][1]);cx.closePath();cx.fill();cx.stroke()}
+ // gold rim glow
+ cx.strokeStyle='rgba(243,220,160,.5)';cx.lineWidth=Math.max(1,S*.012);cx.beginPath();EDGE.forEach((p,i)=>{const t=tr(p);i?cx.lineTo(t[0],t[1]):cx.moveTo(t[0],t[1])});cx.stroke()}
+/* ===== PARTICLES (marigold, petal, kopou, betel) ===== */
+const COL=['#f29a1f','#ffc34a','#e8701a','#e070b4','#c13f8e','#3f6b3a'];let parts=[];
+function burst(x,y,n=30){for(let i=0;i<n;i++){const a=Math.random()*TAU,s=120+Math.random()*300;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-170,r:3+Math.random()*5,c:COL[i%6],rot:Math.random()*3,life:1+Math.random()*.7,k:i%6==5?1:0})}}
+/* ===== STATE + LOOP ===== */
+let W,H,dpr,raf=0,last=0;
+const st={phase:'cover',spin:.6,vel:0,drag:0,fl:0,fs:0,docked:false};
+function size(){dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.75:2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';kick()}
+const prog=()=>clamp(scrollY/(H*.8),0,1);
+const coverPos=()=>{const r=cover.getBoundingClientRect();return{x:r.width/2,y:r.height*.42,d:Math.min(W*.64,300)}};
+function target(){const p=ease(prog()),s=slot.getBoundingClientRect(),l=logo.getBoundingClientRect();
+ return{x:lerp(s.left+s.width/2,l.left+l.width/2,p),y:lerp(s.top+s.height/2,l.top+l.height/2,p),d:lerp(s.width,l.width,p)}}
+function frame(now){
+ raf=0;const dt=last?Math.min(.05,(now-last)/1000):.016;last=now;
+ if(!st.drag){st.spin+=(RM?0:14*Math.PI/180)*dt+st.vel*dt;st.vel*=Math.exp(-3*dt)}
+ let ex=0,tilt=.6,pos;
+ if(st.fl){const f=(now-st.fl)/1100;if(f>=1){st.fl=0;st.spin+=TAU}else{ex+=TAU*ease(f);tilt-=1.3*Math.sin(Math.PI*f)}}
+ if(st.phase=='cover')pos=coverPos();
+ else if(st.fs){const f=clamp((now-st.fs)/1700,0,1),e=1-Math.pow(1-f,3),A=coverPos(),T=target();
+  pos={x:lerp(A.x,T.x,e),y:lerp(A.y,T.y,e),d:lerp(A.d,T.d,e)};ex+=3*Math.PI*e;
+  if(f>=1){st.fs=0;st.spin+=3*Math.PI;document.body.classList.add('landed')}}
+ else pos=target();
+ const dk=st.phase!='cover'&&!st.fs&&!st.fl&&prog()>=1;
+ if(dk!==st.docked){st.docked=dk;document.body.classList.toggle('docked',dk)}
+ parts=parts.filter(p=>(p.life-=dt)>0);
+ cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+ if(!dk){const bob=RM?0:Math.sin(now/700)*pos.d*.012;draw(pos.x,pos.y+bob,pos.d,st.spin+ex,tilt)}
+ for(const p of parts){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=430*dt;p.rot+=dt*4;cx.globalAlpha=Math.min(1,p.life);cx.fillStyle=p.c;cx.beginPath();cx.ellipse(p.x,p.y,p.r*(p.k?1.8:1),p.r*(p.k?.7:1),p.rot,0,TAU);cx.fill()}
+ cx.globalAlpha=1;
+ if(!dk||parts.length||st.fl||st.fs||st.drag)kick();else last=0}
+function kick(){if(!raf)raf=requestAnimationFrame(frame)}
+/* ===== COVER OPEN ===== */
+function open(){
+ if(st.phase!='cover')return;const c=coverPos();burst(c.x,c.y,40);
+ st.phase='open';cover.classList.add('open');cover.setAttribute('aria-expanded','true');
+ document.documentElement.classList.remove('lock');document.body.classList.remove('lock');
+ if(RM){document.body.classList.add('landed')}else st.fs=performance.now();
+ setTimeout(()=>{cover.hidden=true;$('#top').focus({preventScroll:true})},RM?50:1700);kick()}
+cover.addEventListener('click',open);
+/* ===== HERO DRAG / TAP ===== */
+let px=0,pt=0,mv=0,lt=0;
+slot.addEventListener('pointerdown',e=>{if(st.phase=='cover')return;st.drag=1;px=e.clientX;pt=lt=e.timeStamp;mv=0;st.vel=0;slot.setPointerCapture(e.pointerId);kick()});
+slot.addEventListener('pointermove',e=>{if(!st.drag)return;const dx=e.clientX-px,dtm=Math.max(.008,(e.timeStamp-lt)/1000);px=e.clientX;lt=e.timeStamp;st.spin+=dx*.012;mv+=Math.abs(dx);st.vel=clamp(.6*st.vel+.4*dx*.012/dtm,-12,12)});
+const up=e=>{if(!st.drag)return;st.drag=0;if(e.type=='pointerup'&&mv<6&&e.timeStamp-pt<350){st.fl=performance.now();const t=target();burst(t.x,t.y)}kick()};
+slot.addEventListener('pointerup',up);slot.addEventListener('pointercancel',up);
+slot.setAttribute('tabindex','0');slot.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();st.fl=performance.now();kick()}else if(e.key.startsWith('Arrow')){st.vel+=e.key=='ArrowLeft'?-4:4;kick()}});
+/* ===== NAV: sliding highlight, theme, pinned state ===== */
+const links=[...document.querySelectorAll('.pill a')],hl=$('.hl'),nav=$('.nav'),secs=[...document.querySelectorAll('[data-th]')];
+let tick=0;
+function navUpdate(){tick=0;let cur=null,th='night';const vh=innerHeight;
+ secs.forEach(s=>{const r=s.getBoundingClientRect();if(r.top<=44&&r.bottom>44)th=s.dataset.th;if(r.top<vh*.4&&r.bottom>vh*.4)cur=s});
+ nav.classList.toggle('p',th=='paper');
+ const a=cur&&links.find(l=>l.dataset.k==cur.dataset.nav);
+ links.forEach(l=>l.classList.toggle('on',l==a));
+ if(a){hl.style.transform=`translateX(${a.offsetLeft}px)`;hl.style.width=a.offsetWidth+'px';hl.style.opacity=1}else hl.style.opacity=0;
+ const rt=$('#rituals').getBoundingClientRect();document.body.classList.toggle('pinned',rt.top<=0&&rt.bottom>=vh);
+ if(st.phase!='cover')kick()}
+const sched=()=>{if(!tick)tick=requestAnimationFrame(navUpdate)};
+addEventListener('scroll',sched,{passive:true});
+addEventListener('resize',()=>{size();sched()});
+/* pause ambient loops while the hero is off screen */
+new IntersectionObserver(([e])=>$('#top').classList.toggle('off',!e.isIntersecting)).observe($('#top'));
+size();navUpdate();
+})();
+</script>
+</body>
+</html>
